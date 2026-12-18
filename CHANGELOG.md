@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="bug-fixes">
 
@@ -23,6 +23,13 @@
 
 <details>
 
+-   [`e5b9779`](https://github.com/stdlib-js/stdlib/commit/e5b9779f8b8d57170619d3f53848082991f75137) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/mode` [(#17485)](https://github.com/stdlib-js/stdlib/pull/17485) _(by naman goyal)_
+-   [`f42e43c`](https://github.com/stdlib-js/stdlib/commit/f42e43c8f8570f112da0365d9c68c31555a0cce8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/variance` [(#17400)](https://github.com/stdlib-js/stdlib/pull/17400) _(by Debojit Dey)_
+-   [`619e10f`](https://github.com/stdlib-js/stdlib/commit/619e10f86813acacefc5467d10e3c6be2bb8d521) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`75382b3`](https://github.com/stdlib-js/stdlib/commit/75382b370f012e8d083292e07a4942eb865f6c0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`9c3df39`](https://github.com/stdlib-js/stdlib/commit/9c3df39b538b735a156713bf842b66e30c9fc353) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`210954f`](https://github.com/stdlib-js/stdlib/commit/210954f18e29de4259938cdc5c81caeb74e6992d) - **docs:** fix README equation in `stats/base/dists/logistic/entropy` [(#16230)](https://github.com/stdlib-js/stdlib/pull/16230) _(by Prashant Kumar Yadav)_
+-   [`9dc9c23`](https://github.com/stdlib-js/stdlib/commit/9dc9c23db87dc01a155276015baa57e981c6c2bb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/logistic/mean` [(#16846)](https://github.com/stdlib-js/stdlib/pull/16846) _(by Uday Gund)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`ea3ed5a`](https://github.com/stdlib-js/stdlib/commit/ea3ed5a42da2c7489afa83f2b14fcc0e14ca3c72) - **test:** migrate `stats/base/dists/logistic/median` to ULP-based assertions [(#15999)](https://github.com/stdlib-js/stdlib/pull/15999) _(by Athan Reines)_
 -   [`655c38b`](https://github.com/stdlib-js/stdlib/commit/655c38b2c03def3ad4be68dd0e31fff328bb79b7) - **test:** migrate `stats/base/dists/logistic/mode` to ULP-based assertions [(#15597)](https://github.com/stdlib-js/stdlib/pull/15597) _(by Athan Reines)_
@@ -69,12 +76,16 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Debojit Dey
 -   Divyanshu
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 -   Shubham
+-   Uday Gund
+-   naman goyal
 
 </section>
 
